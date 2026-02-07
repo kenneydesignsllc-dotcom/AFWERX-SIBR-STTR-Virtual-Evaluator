@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; background: #0b1220; color: #e5e7eb; }
+header { position: sticky; top: 0; background: #111827; padding: 12px; border-bottom: 1px solid #1f2937; z-index: 10; }
+h1 { margin: 0 0 8px; font-size: 1.1rem; }
+.header-controls { display: flex; gap: 8px; flex-wrap: wrap; }
+input, select, button, textarea { background: #1f2937; color: #e5e7eb; border: 1px solid #334155; border-radius: 6px; padding: 8px; }
+button { cursor: pointer; }
+main { display: grid; grid-template-columns: 1fr 1fr; min-height: calc(100vh - 90px); }
+.left, .right { padding: 10px; overflow: auto; }
+.left { border-right: 1px solid #1f2937; }
+.doc-list { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+.doc-list button.active { border-color: #22d3ee; }
+.viewer, .chat-history, .report { background: #0f172a; border: 1px solid #1f2937; border-radius: 8px; padding: 10px; max-height: 52vh; overflow: auto; }
+.chat-history { min-height: 40vh; }
+.msg { margin-bottom: 10px; }
+.composer { display: grid; grid-template-columns: 1fr auto auto; gap: 8px; margin-top: 8px; }
+textarea { min-height: 72px; }
+pre { white-space: pre-wrap; margin: 0; }
